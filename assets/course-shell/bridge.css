@@ -1,0 +1,23 @@
+/* 變數對照：保留下來的課程內容規則（課程自創元件、示意與範例）用的是各課原本的變數名稱，
+ * 頁面的 :root 移除後，由這裡對到共用外殼的變數，配色跟著外殼的亮色／暖白／深色主題走（決定 10）。
+ * 名稱來源：courses/_規範/design-tokens.md 的 --c-*，以及 basic-office-ai lesson-theme.css 自己的一套。
+ * tools/verify_family.py 會檢查保留規則用到的每個變數這裡或外殼都有定義。
+ */
+:root{
+  /* 設計規範 --c-* */
+  --c-bg:var(--bg);--c-surface:var(--surface);--c-card:var(--card);
+  --c-border:var(--line);--c-border-soft:var(--line);
+  --c-text:var(--ink);--c-heading:var(--ink);--c-muted:var(--muted);--c-faint:var(--faint);
+  --c-main:var(--accent);--c-main-dark:var(--accent-dark);--c-main-soft:var(--tint);
+  /* 色票：規範說不該直接用；兩門課都把 a1～a5 改成主色的深淺（藍、青），這裡對到外殼主色的深淺 */
+  --c-a1:var(--accent);--c-a2:var(--accent-dark);--c-a3:var(--accent);--c-a4:var(--accent-dark);--c-a5:var(--ux-line);--c-a6:var(--warn-ink);
+  --content-w:var(--w);
+  --radius:6px;--radius-sm:4px;--radius-md:6px;--radius-lg:8px;--radius-xl:8px;
+  /* basic-office-ai 自己的一套 */
+  --border:var(--line);--ink-1:var(--ink);--ink-2:var(--muted);--ink-3:var(--faint);
+  --ok:var(--accent);--ok-soft:var(--tint);--bad-soft:rgba(180,35,24,.07);
+  --surface-soft:var(--surface);--surface-warm:var(--warn-bg);
+  --font-sans:var(--sans);--font-mono:var(--mono);--font-num:var(--sans);
+  --shadow-sm:none;--ease-out:ease-out;
+}
+html[data-theme="dark"]{--bad-soft:rgba(248,113,113,.12)}

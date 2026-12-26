@@ -1,0 +1,24 @@
+/* 工具頁：A 族的範本庫等頁面，掛在講義頁那兩個檔之後，只放和講義頁不同的寫法。
+ * 初版由 tools/build_shell_css.py 從兩門試做課移除的規則整理（顏色改用外殼變數，拿掉陰影與漸層，圓角上限 8px）。
+ * 之後以本檔為正本手改，不再重跑那支程式。規範見 theme.css 開頭；各頁掛哪些檔見 shell/README.md。
+ */
+.page-hero{max-width:var(--content-w);margin:0 auto;padding:64px 48px 40px}
+.lesson-tagline{font-size:.95rem;color:var(--c-muted);line-height:1.9;margin-bottom:20px}
+.lesson-section{max-width:var(--content-w);margin:0 auto;padding:16px 48px}
+.intro-band{padding:4px 0 4px 24px;margin:24px 0 12px;border-left:1px solid var(--c-text)}
+.intro-text{font-size:.88rem;color:var(--c-muted);line-height:1.9}
+@media(max-width:600px){.lesson-title{max-width:100%;font-size:1.5rem}}
+.topbar-nav{display:flex;gap:16px;margin-left:4px}
+.topbar-nav a{font-size:.82rem;color:var(--c-muted);text-decoration:none}
+.topbar-nav a:hover{color:var(--c-text)}
+@media(max-width:600px){.topbar-nav{display:none}}
+
+/* ── 以下手寫 ── */
+/* 範本庫的「展開完整 Prompt」：原頁面寫成元素規則（details、summary），分類時被歸到基礎元素移除了，
+   其實是範本卡自己的元件，這裡限定在 .pcard-foot 裡照原樣畫回來（顏色走變數對照）。 */
+.pcard-foot details{border-top:1px solid var(--c-border-soft);margin-top:8px}
+.pcard-foot details summary{list-style:none;cursor:pointer;padding:10px 0 8px;font-size:.78rem;color:var(--c-muted);letter-spacing:.05em;display:flex;align-items:center;justify-content:space-between}
+.pcard-foot details summary::-webkit-details-marker{display:none}
+.pcard-foot details summary::after{content:"▾";font-size:.75rem;color:var(--c-faint);transition:transform .2s}
+.pcard-foot details[open] summary{color:var(--c-text);margin-bottom:0;padding-bottom:8px;border-bottom:0}
+.pcard-foot details[open] summary::after{content:"▾";transform:rotate(180deg)}
