@@ -3,10 +3,10 @@
  * 之後以本檔為正本手改，不再重跑那支程式。規範見 theme.css 開頭；各頁掛哪些檔見 shell/README.md。
  */
 .page-hero{max-width:var(--content-w);margin:0 auto;padding:64px 48px 40px}
-.lesson-tagline{font-size:.95rem;color:var(--c-muted);line-height:1.9;margin-bottom:20px}
+.lesson-tagline{font-size:.95rem;color:var(--c-muted);line-height:2.1;margin-bottom:20px}
 .lesson-section{max-width:var(--content-w);margin:0 auto;padding:16px 48px}
 .intro-band{padding:4px 0 4px 24px;margin:24px 0 12px;border-left:1px solid var(--c-text)}
-.intro-text{font-size:.88rem;color:var(--c-muted);line-height:1.9}
+.intro-text{font-size:.88rem;color:var(--c-muted);line-height:2.1}
 @media(max-width:600px){.lesson-title{max-width:100%;font-size:1.5rem}}
 .topbar-nav{display:flex;gap:16px;margin-left:4px}
 .topbar-nav a{font-size:.82rem;color:var(--c-muted);text-decoration:none}

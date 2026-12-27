@@ -14,7 +14,7 @@
 .qa-item summary{cursor:pointer;font-size:.92rem;font-weight:700;color:var(--c-text);padding:16px 20px;list-style:none;user-select:none;line-height:1.6;position:relative;padding-right:40px}
 .qa-item summary::-webkit-details-marker{display:none}
 .qa-item[open] summary{border-bottom:1px solid var(--c-border-soft)}
-.qa-item .qa-body{padding:14px 18px;font-size:.88rem;color:var(--c-muted);line-height:1.85}
+.qa-item .qa-body{padding:14px 18px;font-size:.88rem;color:var(--c-muted);line-height:2.05}
 details.material-block{margin:16px 0;border:1px solid var(--c-border);border-radius:var(--radius);overflow:hidden}
 details.material-block>summary{padding:12px 18px;background:var(--c-surface);font-size:.88rem;font-weight:500;color:var(--c-text);cursor:pointer;user-select:none;list-style:none;display:flex;align-items:center;gap:8px}
 details.material-block>summary::before{content:"▶";font-size:.65rem;color:var(--c-faint);transition:transform .2s}
@@ -24,20 +24,20 @@ details.material-block>summary::-webkit-details-marker{display:none}
 .qa-list{display:flex;flex-direction:column;gap:12px;margin:20px 0}
 .qa-item summary::after{content:'＋';position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:1rem;color:var(--c-faint);font-weight:400;font-family:'Noto Sans TC',sans-serif}
 .qa-item[open] summary::after{content:'－'}
-.qa-body{padding:16px 20px;font-size:.88rem;color:var(--c-muted);line-height:1.9}
+.qa-body{padding:16px 20px;font-size:.88rem;color:var(--c-muted);line-height:2.1}
 .qa-body strong{color:var(--c-text);font-weight:700}
 .steps-inline{display:flex;flex-direction:column;gap:12px;margin:20px 0}
 .step-inline-row{display:grid;grid-template-columns:28px 1fr;gap:0 14px;align-items:start}
 .step-inline-num{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--c-border);display:flex;align-items:center;justify-content:center;font-family:'Shippori Mincho',serif;font-size:.78rem;color:var(--c-faint);font-weight:500;flex-shrink:0;margin-top:2px}
-.step-inline-body{font-size:.9rem;color:var(--c-text);line-height:1.85;padding-top:2px}
+.step-inline-body{font-size:.9rem;color:var(--c-text);line-height:2.05;padding-top:2px}
 .step-inline-body strong{font-weight:700}
-.step-inline-body .step-sub{font-size:.85rem;color:var(--c-muted);margin-top:4px;line-height:1.8}
+.step-inline-body .step-sub{font-size:.85rem;color:var(--c-muted);margin-top:4px;line-height:2}
 details.expected-block{margin:16px 0;border:1px solid var(--c-border);border-radius:var(--radius);overflow:hidden}
 details.expected-block>summary{padding:12px 18px;background:var(--c-surface);font-size:.85rem;font-weight:500;color:var(--c-muted);cursor:pointer;user-select:none;list-style:none;display:flex;align-items:center;gap:8px}
 details.expected-block>summary::before{content:"▶";font-size:.65rem;color:var(--c-faint);transition:transform .2s}
 details.expected-block[open]>summary::before{transform:rotate(90deg)}
 details.expected-block>summary::-webkit-details-marker{display:none}
-details.expected-block .expected-body{padding:16px 18px;font-size:.85rem;color:var(--c-muted);line-height:1.9;white-space:pre-wrap;font-family:'Courier New',monospace}
+details.expected-block .expected-body{padding:16px 18px;font-size:.85rem;color:var(--c-muted);line-height:2.1;white-space:pre-wrap;font-family:'Courier New',monospace}
 .nav-return{max-width:var(--content-w,780px);margin:0 auto;padding:0 48px 16px;display:flex;justify-content:center}
 .nav-return-link{font-size:.82rem!important;color:var(--c-muted,var(--muted))!important;background:transparent!important;border-color:var(--c-border,var(--line))!important}
 .nav-return-link:hover{color:var(--c-main,var(--muted))!important;background:var(--c-surface,var(--surface))!important;border-color:var(--c-main,var(--muted))!important}
@@ -45,14 +45,14 @@ details.expected-block .expected-body{padding:16px 18px;font-size:.85rem;color:v
 .nav-disabled:hover{color:var(--c-faint,var(--muted))!important;background:transparent!important;border-color:var(--c-border-soft,var(--surface))!important}
 @media(max-width:768px){.nav-return{padding-left:20px;padding-right:20px}}
 @media(max-width:600px){.nav-return{padding-left:24px;padding-right:24px}}
-.nav-return-note{font-size:.82rem;color:var(--c-muted,var(--muted));line-height:1.7}
+.nav-return-note{font-size:.82rem;color:var(--c-muted,var(--muted));line-height:1.9}
 .output-fold{margin:20px 0;border:1px solid var(--c-border);border-radius:var(--radius);overflow:hidden}
 .output-fold>summary{padding:12px 18px;background:var(--c-surface);font-size:.88rem;font-weight:500;color:var(--c-text);cursor:pointer;user-select:none;list-style:none;display:flex;align-items:center;gap:8px}
 .output-fold>summary::before{content:"▶";color:var(--c-faint);transition:transform .2s;font-size:.72rem}
 .output-fold[open]>summary::before{transform:rotate(90deg)}
 .output-fold>summary::-webkit-details-marker{display:none}
 .output-fold-body{padding:16px 18px;background:var(--c-card);border-top:1px solid var(--c-border-soft)}
-.qa-item-body{padding:14px 18px;font-size:.88rem;color:var(--c-muted);line-height:1.85}
+.qa-item-body{padding:14px 18px;font-size:.88rem;color:var(--c-muted);line-height:2.05}
 
 /* ── 以下手寫：外殼元件放在 A 族頁面裡的位置（不是從原規則整理來的） ── */
 /* 原頁面的 main 是全寬，寬度由 .page-hero／.lesson-section 自己控制；theme.css 的 main 寬度在這裡放掉 */

@@ -21,3 +21,22 @@
   --shadow-sm:none;--ease-out:ease-out;
 }
 html[data-theme="dark"]{--bad-soft:rgba(248,113,113,.12)}
+
+/* 行距（決定 22）：兩族的內文行距比 UI/UX 高 0.2（例如 1.9 → 2.1）。theme.css 的值在這裡同選擇器覆寫，
+ * 兩族自己的樣式表與頁面保留規則直接改值（tools/apply_shell.py 的 LH_BUMP）。標題與 1.6 以下的短標籤不動。 */
+body{line-height:2.1}
+.lead{line-height:2.1}
+.cap{line-height:1.9}
+.see{line-height:2.05}
+table{line-height:1.95}
+main .copy{line-height:2}
+.toc .d{line-height:1.9}
+.overview-table td{line-height:1.9}
+.unit-parts{line-height:1.95}
+main[data-正文] [data-kind="導言"]{line-height:2.1}
+main[data-正文] [data-kind="看到"]{line-height:2.05}
+main[data-正文] [data-kind="圖說"],main[data-正文] [data-kind="註"],main[data-正文] figcaption{line-height:1.9}
+main[data-正文] pre[data-kind="複製"]{line-height:1.95}
+.ux-why{line-height:1.9}
+.ux-lb-cap{line-height:1.85}
+.ux-break p{line-height:1.95}

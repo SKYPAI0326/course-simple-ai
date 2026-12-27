@@ -18,21 +18,21 @@
 <link rel="canonical" href="https://skypai0326.github.io/course-simple-ai/CH1-2.html">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-.quiz-ans-body{font-size:.88rem;color:var(--c-muted);line-height:1.85;padding-top:10px}
+.quiz-ans-body{font-size:.88rem;color:var(--c-muted);line-height:2.05;padding-top:10px}
 .code-wrap{position:relative;margin:16px 0}.code-wrap .code-block{margin:0}.copy-btn{position:absolute;top:10px;right:10px;background:rgba(255,255,255,.12);color:#eef3f9;border:1px solid rgba(255,255,255,.2);border-radius:var(--radius-sm);padding:4px 12px;font-size:.75rem;font-family:'Noto Sans TC',sans-serif;cursor:pointer;transition:background .2s;line-height:1.6}.copy-btn:hover{background:rgba(255,255,255,.22)}.copy-btn.copied{background:rgba(36,94,140,.4);border-color:rgba(36,94,140,.6)}
 details.material-block .material-body{padding:0}.code-wrap.in-details .code-block{border-radius:0;margin:0}
 .fill-prompt{background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);padding:18px 20px;margin:16px 0}
 .fill-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;flex-wrap:wrap;gap:8px}
 .fill-label{font-size:.72rem;color:var(--c-faint);letter-spacing:.12em;font-weight:500;font-family:'Shippori Mincho',serif}
 .fill-hint{font-size:.72rem;color:var(--c-muted);line-height:1.6}
-.fill-template{font-family:'Noto Sans TC',monospace,sans-serif;font-size:.82rem;color:var(--c-text);background:var(--c-surface);border:1px solid var(--c-border-soft);border-radius:var(--radius);padding:14px 16px;line-height:1.95;white-space:pre-wrap;word-break:break-word;margin:0 0 16px;position:relative}
+.fill-template{font-family:'Noto Sans TC',monospace,sans-serif;font-size:.82rem;color:var(--c-text);background:var(--c-surface);border:1px solid var(--c-border-soft);border-radius:var(--radius);padding:14px 16px;line-height:2.15;white-space:pre-wrap;word-break:break-word;margin:0 0 16px;position:relative}
 .fill-template .slot{display:inline;color:var(--c-main);background:rgba(36,94,140,.1);padding:1px 6px;border-radius:4px;font-weight:500;border:1px solid rgba(36,94,140,.25);transition:background .2s,color .2s,border-color .2s}
 .fill-template .slot.filled{color:var(--c-text);background:rgba(36,94,140,.04);border-color:rgba(36,94,140,.15);font-weight:400}
 .fill-form-head{font-size:.72rem;color:var(--c-faint);letter-spacing:.12em;font-weight:500;font-family:'Shippori Mincho',serif;margin:6px 0 10px}
 .fill-fields{display:flex;flex-direction:column;gap:10px;margin-bottom:14px}
 .fill-field{display:flex;flex-direction:column;gap:4px}
 .field-name{font-size:.8rem;color:var(--c-text);font-weight:500}
-.fill-field textarea{font-family:inherit;font-size:.85rem;color:var(--c-text);background:var(--card);border:1px solid var(--c-border);border-radius:var(--radius-sm);padding:8px 12px;line-height:1.7;resize:vertical;min-height:36px;outline:none;transition:border-color .2s;box-sizing:border-box;width:100%}
+.fill-field textarea{font-family:inherit;font-size:.85rem;color:var(--c-text);background:var(--card);border:1px solid var(--c-border);border-radius:var(--radius-sm);padding:8px 12px;line-height:1.9;resize:vertical;min-height:36px;outline:none;transition:border-color .2s;box-sizing:border-box;width:100%}
 .fill-field textarea:focus{border-color:var(--c-main)}
 .fill-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;margin-top:4px;padding-top:12px;border-top:1px solid var(--c-border-soft)}
 .btn-fill-merge{font-size:.82rem;color:var(--on-accent);background:var(--c-main);border:1px solid var(--c-main);padding:8px 20px;border-radius:var(--radius);font-family:inherit;cursor:pointer;transition:filter .2s;letter-spacing:.05em;font-weight:500;position:static}
