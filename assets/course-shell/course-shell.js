@@ -713,10 +713,12 @@
     var doneCount = 0;
     var links = document.querySelectorAll('ul.toc li a');
     links.forEach(function (a) {
-      var href = a.getAttribute('href');
-      if (!href || !byFile[href]) return;
-      var info = byFile[href];
-      var key = ch.dir + '/' + href;
+      var href = (a.getAttribute('href') || '').split('#')[0];
+      // 章目錄頁不一定和這章的頁在同一個資料夾（舊課的 module1.html 在根目錄、頁在 part1/），連結會帶資料夾
+      var f = byFile[href] ? href : Object.keys(byFile).filter(function (x) { return href.slice(-(x.length + 1)) === '/' + x; })[0];
+      if (!href || !f) return;
+      var info = byFile[f];
+      var key = chKey(ch, f);  // 和講義頁存進度用同一個名稱（根目錄的章 dir 是空字串，不能寫成 '/' + 檔名）
       var isAp = href.indexOf('appendix') !== -1;
       if (!isAp) totalCount++;
 
@@ -844,8 +846,8 @@
       var txt = el.textContent.trim();
       if (txt === '動手' || txt.indexOf('跟著做') !== -1) {
         el.classList.add('ux-sec-action');
-        if (!el.id) el.id = 'ux-hands-on';
-        handsOnAnchor = { id: el.id, label: txt };
+        if (!el.id) el.id = handsOnAnchor ? 'ux-hands-on-' + (idx + 1) : 'ux-hands-on';  // 同頁有多段時 id 不重複，跳到第一段
+        if (!handsOnAnchor) handsOnAnchor = { id: el.id, label: txt };
       } else if (txt.indexOf('做錯') !== -1 || txt.indexOf('改壞') !== -1) {
         el.classList.add('ux-sec-rescue');
         if (!el.id) el.id = 'ux-rescue';
@@ -2290,7 +2292,7 @@
               tip = '跳到本節第 ' + targetStep + ' 步';
             }
           }
-        } else if (targetCh && targetLes !== null && !isNaN(targetCh)) {
+        } else if (targetCh !== null && targetLes !== null && !isNaN(targetCh)) {  // 第零章的章號是 0，不能用真假值判斷
           var chInfo = MAP[String(targetCh)];
           var lesInfo = chInfo && chInfo.items ? chInfo.items[String(targetLes)] : null;
           if (lesInfo) {
